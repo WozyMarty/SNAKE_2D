@@ -1,0 +1,1 @@
+g++ main.cpp -I "E:/c++ librarys/SFML-2.5.1-windows-gcc-7.3.0-mingw-64-bit/SFML-2.5.1/include" -L "E:/c++ librarys/SFML-2.5.1-windows-gcc-7.3.0-mingw-64-bit/SFML-2.5.1/lib" -lsfml-graphics -lsfml-window -lsfml-system -o app.exe -std=c++17
